@@ -2,5 +2,6 @@
   "name": "Clear Old Event Reminders",
   "description": "Prevents old calendar event notifications from popping up if your device wasn't running when the notification should have fired.",
   "uuid": "clear-old-event-reminders@pbg4444",
-  "shell-version": ["50"]
+  "shell-version": ["50", "51"],
+  "url": "https://github.com/Pbg4444/clear-old-event-reminders"
 }
